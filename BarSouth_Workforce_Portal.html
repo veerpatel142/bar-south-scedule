@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar South Workforce Portal</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#eef2f7}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:220px;background:#1f2937;color:white;padding:20px}
+.sidebar h2{margin-top:0}
+.sidebar ul{list-style:none;padding:0}
+.sidebar li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.main{margin-left:240px;padding:25px}
+.card{background:white;border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px;border:1px solid #ddd}
+th{background:#f3f4f6}
+.login{max-width:350px}
+input{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:6px}
+button{padding:10px 16px;border:none;border-radius:6px;background:#111827;color:white}
+.badge{padding:4px 8px;border-radius:5px;background:#e5e7eb}
+</style>
+</head>
+<body>
+<div class="sidebar">
+<h2>Bar South</h2>
+<ul>
+<li>Dashboard</li>
+<li>Schedules</li>
+<li>Time Off</li>
+<li>Payroll</li>
+<li>Management</li>
+</ul>
+</div>
+
+<div class="main">
+<div class="card login">
+<h3>Employee Portal Login</h3>
+<input placeholder="Employee ID">
+<input type="password" placeholder="Password">
+<button>Sign In</button>
+</div>
+
+<div class="card">
+<h2>Weekly Schedule</h2>
+<p><strong>Business Hours:</strong> 11:00 AM – 2:00 AM</p>
+<table>
+<tr><th>Employee</th><th>Shift</th><th>Break</th><th>Role</th></tr>
+<tr><td><b>Veer Patel</b></td><td>12:00 PM – 6:00 PM</td><td>3:00 PM – 4:00 PM</td><td><span class="badge">Kitchen & Bar Support</span></td></tr>
+<tr><td>Jordan Smith</td><td>11:00 AM – 7:00 PM</td><td>2:00 PM – 2:30 PM</td><td>Kitchen</td></tr>
+<tr><td>Taylor Johnson</td><td>1:00 PM – 9:00 PM</td><td>5:00 PM – 5:30 PM</td><td>Bar</td></tr>
+<tr><td>Alex Martinez</td><td>4:00 PM – 12:00 AM</td><td>8:00 PM – 8:30 PM</td><td>Kitchen</td></tr>
+<tr><td>Morgan Lee</td><td>6:00 PM – 2:00 AM</td><td>10:00 PM – 10:30 PM</td><td>Bartender</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>Manager Notes</h3>
+<p>Please arrive 10 minutes before your scheduled shift. Schedule subject to change based on business needs.</p>
+</div>
+</div>
+</body>
+</html>
